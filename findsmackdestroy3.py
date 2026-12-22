@@ -2,7 +2,7 @@
 # Find, Smack, Destroy! v3
 # Made By SirHenricus, December 2026
 # Made for MacOS users, requires ffmpeg
-# Finds all Smacker and Bink video files in a provided directory and creates an ffmpeg input list of all of them
+# Finds all Smacker and Bink video files in a provided directory and converts them to modern formats.
 
 # This was originally a zsh script but it wasn't working out, so I'm doing a python script instead
 
