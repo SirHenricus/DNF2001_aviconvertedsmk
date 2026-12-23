@@ -5,6 +5,6 @@ I used a quick and dirty python script to find all the .smk files in the game te
 
 [CPJ Blender Plugin](https://github.com/DarkDefender/io_mesh_cannibal)
 
-[DNF2001 Source Code](https://github.com/DarkDefender/io_mesh_cannibal)
+[DNF2001 Source Code](https://github.com/Ozymandias81/DNF2001-Org/tree/main)
 
 [Wikipedia for Smacker Video Format](https://en.wikipedia.org/wiki/Smacker_video)
